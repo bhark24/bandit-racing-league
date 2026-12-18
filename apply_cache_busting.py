@@ -151,8 +151,16 @@ def auto_push_website_alert(changed_files):
     try:
         import send_brl_notification
         low = [f.lower() for f in changed_files]
+        html_count = sum(1 for f in low if f.endswith('.html'))
 
-        if any('teams_data.js' in f or 'teams.html' in f for f in low):
+        if html_count > 5:
+            send_brl_notification.push_brl_notification(
+                "🔄 Bandit Racing League Website Updated!",
+                "Site-wide navigation and updates have been published on banditracingleague.net. Tap to view!",
+                target_url="/index.html",
+                category="website_update"
+            )
+        elif any('teams_data.js' in f or 'teams.html' in f for f in low):
             send_brl_notification.push_brl_notification(
                 "🏁 Franchise Teams & Economy Updated!",
                 "New franchise team roster, garage, or financial ledger updates have been posted on banditracingleague.net.",
