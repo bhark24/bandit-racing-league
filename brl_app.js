@@ -1145,6 +1145,19 @@
                     <button id="brl-app-close-btn" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.2); color:#fff; width:34px; height:34px; border-radius:8px; cursor:pointer; font-size:1rem;">✕</button>
                 </div>
 
+                <!-- RECENT LEAGUE ALERTS FEED (ALWAYS AT TOP) -->
+                <div class="brl-app-section" style="border-color: rgba(255, 30, 45, 0.4);">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                        <span style="font-family:'Outfit',sans-serif; font-size:0.85rem; font-weight:900; color:#fff; text-transform:uppercase; letter-spacing:1px;">
+                            📡 Recent League Alerts &amp; Broadcasts
+                        </span>
+                        <span style="font-size:0.72rem; color:#ff1e2d;">● Live Sync</span>
+                    </div>
+                    <div id="brl-notif-feed-list" style="display:flex; flex-direction:column; gap:8px; max-height:220px; overflow-y:auto;">
+                        <div style="color:#888; font-size:0.84rem; text-align:center; padding:14px;">Loading live league alerts...</div>
+                    </div>
+                </div>
+
                 <!-- LIVE FANTASY COUNTDOWN & 1-TAP PICK BUTTON (#1) -->
                 <div style="background:linear-gradient(135deg, rgba(255,145,0,0.16), rgba(15,18,26,0.95)); border:1.5px solid #ff9100; border-radius:10px; padding:10px 14px; margin-bottom:14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
                     <div style="flex:1; min-width:200px;">
@@ -1259,19 +1272,6 @@
                         📨 Send Test Notification to My Device
                     </button>
                     <div id="brl-alert-feedback" style="display:none; margin-top:8px; font-size:0.82rem; color:#ff1e2d; text-align:center; font-weight:bold;"></div>
-                </div>
-
-                <!-- STEP 3: RECENT LEAGUE ALERTS FEED -->
-                <div class="brl-app-section">
-                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-                        <span style="font-family:'Outfit',sans-serif; font-size:0.85rem; font-weight:900; color:#fff; text-transform:uppercase; letter-spacing:1px;">
-                            📡 Recent League Alerts &amp; Broadcasts
-                        </span>
-                        <span style="font-size:0.72rem; color:#ff1e2d;">● Live Sync</span>
-                    </div>
-                    <div id="brl-notif-feed-list" style="display:flex; flex-direction:column; gap:8px; max-height:190px; overflow-y:auto;">
-                        <div style="color:#888; font-size:0.84rem; text-align:center; padding:14px;">Loading live league alerts...</div>
-                    </div>
                 </div>
 
                 <!-- STEP 4: COMMISSIONER PUSH CONSOLE (WITH OUTLAW CHALLENGE & DISCORD WEBHOOK SYNC) -->
