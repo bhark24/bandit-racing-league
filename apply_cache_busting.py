@@ -187,10 +187,17 @@ def auto_push_website_alert(changed_files):
                 target_url="/wall-of-shame.html",
                 category="website_update"
             )
-        elif any('season17.html' in f or 'rulebook.html' in f for f in low):
+        elif any('rulebook.html' in f for f in low):
             send_brl_notification.push_brl_notification(
-                "🤠 Season 17 Hub & Rulebook Updated!",
-                "New Season 17 attractions, poll updates, or rulebook revisions are now live!",
+                "📖 Official BRL Rulebook Updated!",
+                "Official Bandit Racing League rulebook revisions are now live on banditracingleague.net.",
+                target_url="/rulebook.html",
+                category="website_update"
+            )
+        elif any('season17.html' in f for f in low):
+            send_brl_notification.push_brl_notification(
+                "🤠 Season 17 Hub Updated!",
+                "New Season 17 news, schedule updates, and details are now live on the Season 17 Hub!",
                 target_url="/season17.html",
                 category="website_update"
             )
