@@ -61,7 +61,8 @@
         { tuesdayDate: '2026-10-27', date: '2026-10-28', track: 'Kansas Speedway', round: 'Chase Round 2 — Wendy Jo Memorial 110' },
         { tuesdayDate: '2026-11-03', date: '2026-11-04', track: 'Mid-Ohio Sports Car Course', round: 'Chase Round 3 — Road Course Showdown' },
         { tuesdayDate: '2026-11-10', date: '2026-11-11', track: 'Phoenix Raceway', round: 'Chase Round 4 — Desert Dogleg Elimination' },
-        { tuesdayDate: '2026-11-17', date: '2026-11-18', track: 'Homestead-Miami Speedway', round: 'Season 16 Championship Finale' }
+        { tuesdayDate: '2026-11-17', date: '2026-11-18', track: 'Homestead-Miami Speedway', round: 'Season 16 Championship Finale' },
+        { tuesdayDate: '2027-01-19', date: '2027-01-20', track: 'Geezer Authentics at Daytona', round: 'Season 17 Opener' }
     ];
 
     let deferredInstallPrompt = null;
