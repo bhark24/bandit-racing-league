@@ -35,7 +35,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Teko:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1797635179">
+    <link rel="stylesheet" href="styles.css?v=1797642385">
     <style>
         .card {
             padding: 0;
@@ -213,11 +213,11 @@
             background: rgba(255, 204, 0, 0.08);
         }
     </style>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=1797635179">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=1797635179">
-    <link rel="shortcut icon" href="favicon.ico?v=1797635179">
-    <link rel="manifest" href="manifest.json?v=1797635179">
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1797635179">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=1797642385">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=1797642385">
+    <link rel="shortcut icon" href="favicon.ico?v=1797642385">
+    <link rel="manifest" href="manifest.json?v=1797642385">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1797642385">
 </head>
 <body>
     <!-- Navbar -->
@@ -268,6 +268,31 @@
         </div>
     </header>
 
+    <!-- Season 17 Car Numbers Notification Banner -->
+    <section class="container" id="s17-car-numbers-notice" style="margin-bottom: 36px;">
+        <div style="background: linear-gradient(145deg, rgba(16, 20, 28, 0.98), rgba(10, 12, 18, 0.99)); border: 2px solid var(--chase-yellow); border-radius: 14px; padding: 22px 26px; box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6), 0 0 28px rgba(255, 204, 0, 0.16); position: relative; overflow: hidden;">
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--chase-yellow), var(--neon-green), #5865F2);"></div>
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 18px;">
+                <div style="flex: 1 1 560px; min-width: 0;">
+                    <div style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 900; color: var(--chase-yellow); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 8px;">
+                        🏁 SEASON 17 CAR NUMBERS — LOCK IN YOUR NUMBER!
+                    </div>
+                    <p style="color: #e4e4e4; font-size: 0.95rem; line-height: 1.55; margin: 0 0 12px 0;">
+                        It’s time to lock in your car number for <strong style="color: #fff;">Season 17</strong>! Post in <strong style="color: #8ea1e1;">#car-numbers-s17-registration</strong> on Discord with your intent to run <strong style="color: var(--neon-green);">Full-Time</strong> or <strong style="color: var(--neon-green);">Part-Time</strong> and the <strong style="color: #fff;">car number</strong> you are requesting.
+                    </p>
+                    <ul style="color: #ccc; font-size: 0.88rem; line-height: 1.55; margin: 0; padding-left: 18px;">
+                        <li style="margin-bottom: 4px;"><strong style="color: #fff;">Open Numbers:</strong> Requested numbers you don’t currently hold are granted <strong style="color: var(--chase-yellow);">first-come, first-served</strong> if available.</li>
+                        <li style="margin-bottom: 4px;"><strong style="color: #fff;">Submission Cutoff:</strong> Effective <strong style="color: var(--chase-yellow);">one week prior to the start of Season 17</strong>.</li>
+                        <li><strong style="color: #fff;">Former Champion Numbers:</strong> Any previous champion’s car number remains reserved for that champion regardless of participation—unless they have clearly stated zero intent to return to the league.</li>
+                    </ul>
+                </div>
+                <div style="display: flex; align-items: center; align-self: center;">
+                    <a href="https://discord.gg/4sX2hfJ8d" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: #5865F2; border-color: #5865F2; color: #fff; font-weight: 900; padding: 12px 22px; white-space: nowrap; box-shadow: 0 0 18px rgba(88, 101, 242, 0.45);">💬 Post in #car-numbers-s17-registration &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Head-to-Head Driver Comparison Tool (#6) -->
     <section class="container" id="h2h-comparison-section" style="margin-bottom: 45px;">
         <div style="background: linear-gradient(145deg, rgba(16, 20, 28, 0.96), rgba(8, 10, 15, 0.99)); border: 2px solid rgba(255, 30, 45, 0.45); border-radius: 14px; padding: 24px; box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6), 0 0 25px rgba(255, 30, 45, 0.12); position: relative; overflow: hidden;">
@@ -315,10 +340,10 @@
         </div>
     </section>
 
-    <script src="supabase_config.js?v=1797635179"></script>
-    <script src="teams_data.js?v=1797635179"></script>
-    <script src="roster_data.js?v=1797635179"></script>
-    <script src="season16_stats_data.js?v=1797635179"></script>
+    <script src="supabase_config.js?v=1797642385"></script>
+    <script src="teams_data.js?v=1797642385"></script>
+    <script src="roster_data.js?v=1797642385"></script>
+    <script src="season16_stats_data.js?v=1797642385"></script>
     <script>
         const grid = document.getElementById('driver-grid');
 
@@ -968,6 +993,6 @@
             <p>&copy; 2026 Bandit Racing League. All rights reserved.</p>
         </div>
     </footer>
-    <script src="brl_app.js?v=1797635179"></script>
+    <script src="brl_app.js?v=1797642385"></script>
 </body>
 </html>
