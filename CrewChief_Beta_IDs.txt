@@ -3,3 +3,4 @@
 !UPDATE_MESSAGE=New Bandit Crew Chief Beta update available! Click to download.
 # Bandit Crew Chief Beta — Authorized iRacing Customer IDs (one per line)
 315521
+496221 # Nicole
