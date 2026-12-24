@@ -48,8 +48,8 @@ const rosterData = {
     "status": "full-time"
   },
   "13": {
-    "driver": "JONATHON PLATT",
-    "status": "past-champion"
+    "driver": "",
+    "status": "available"
   },
   "14": {
     "driver": "JASON ALLEGRINI",
