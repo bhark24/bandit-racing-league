@@ -253,7 +253,7 @@ const rosterData = {
   },
   "00": {
     "driver": "Jackson Knaak",
-    "status": "part-time"
+    "status": "full-time"
   },
   "02": {
     "driver": "NOLAN GROSS",
