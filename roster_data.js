@@ -233,7 +233,7 @@ const rosterData = {
   },
   "91": {
     "driver": "BRANDON JACKSON",
-    "status": ""
+    "status": "full-time"
   },
   "93": {
     "driver": "SCOTT SANDERSON",
