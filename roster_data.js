@@ -217,7 +217,7 @@ const rosterData = {
   },
   "84": {
     "driver": "DAVID LEAKEY",
-    "status": ""
+    "status": "part-time"
   },
   "85": {
     "driver": "CODY WELCH",
