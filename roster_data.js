@@ -286,6 +286,11 @@ const rosterData = {
   "100": {
     "driver": "DANIEL GRYCE",
     "status": "past-champion"
+  },
+  "78": {
+    "driver": "MARSHALL CROCKER JR",
+    "status": "",
+    "note": "Previous Broadcaster: Full Send Racing Network"
   }
 };
 
