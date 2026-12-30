@@ -16,8 +16,8 @@ const rosterData = {
     "status": "full-time"
   },
   "5": {
-    "driver": "SEAN BRITT",
-    "status": ""
+    "driver": "",
+    "status": "available"
   },
   "6": {
     "driver": "NICOLE KRIESEL",
@@ -76,8 +76,8 @@ const rosterData = {
     "status": "available"
   },
   "20": {
-    "driver": "HUNTER SENIOR",
-    "status": ""
+    "driver": "",
+    "status": "available"
   },
   "21": {
     "driver": "NATHAN SANTOS",
@@ -108,8 +108,8 @@ const rosterData = {
     "status": "full-time"
   },
   "29": {
-    "driver": "GARRET BOBO",
-    "status": ""
+    "driver": "",
+    "status": "available"
   },
   "30": {
     "driver": "CARTER PHILLIPS",
@@ -128,8 +128,8 @@ const rosterData = {
     "status": ""
   },
   "36": {
-    "driver": "COLLIN ANDERSON",
-    "status": ""
+    "driver": "",
+    "status": "available"
   },
   "37": {
     "driver": "CHAD HARTLE",
@@ -240,8 +240,8 @@ const rosterData = {
     "status": "full-time"
   },
   "96": {
-    "driver": "LUCAS WILSON",
-    "status": ""
+    "driver": "",
+    "status": "available"
   },
   "97": {
     "driver": "EDDIE HAGIGH",
@@ -268,8 +268,8 @@ const rosterData = {
     "status": ""
   },
   "03": {
-    "driver": "JUSTIN ZIEMIECKI",
-    "status": ""
+    "driver": "",
+    "status": "available"
   },
   "01": {
     "driver": "ADAM TAHAN",
