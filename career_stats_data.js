@@ -1,5 +1,5 @@
 const careerStatsData = {
-  "generatedAt": "2026-12-29 22:35:36",
+  "generatedAt": "2026-12-29 22:45:45",
   "source": "https://simracerhub.com/league_stats.php?league_id=1810",
   "racesCounted": 247,
   "byId": {
@@ -84,7 +84,7 @@ const careerStatsData = {
       "driverId": 39651,
       "name": "Terry Kondas",
       "starts": 116,
-      "wins": 0,
+      "wins": 1,
       "top5": 7,
       "top10": 26,
       "poles": 0,
@@ -2814,7 +2814,7 @@ const careerStatsData = {
       "driverId": 39651,
       "name": "Terry Kondas",
       "starts": 116,
-      "wins": 0,
+      "wins": 1,
       "top5": 7,
       "top10": 26,
       "poles": 0,

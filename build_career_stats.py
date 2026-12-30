@@ -88,19 +88,25 @@ def main():
             entry["finishSum"] += fin
             entry["finishCount"] += 1
 
+    # Verified pre-SimRacerHub career adjustments (preserved across future rebuilds)
+    MANUAL_CAREER_ADJUSTMENTS = {
+        "39651": {"wins": 1},  # Terry Kondas: 1 win in a season missing from SimRacerHub
+    }
+
     by_id = {}
     by_name = {}
     for did, e in agg.items():
+        adj = MANUAL_CAREER_ADJUSTMENTS.get(did, {})
         avg_fin = round(e["finishSum"] / e["finishCount"], 1) if e["finishCount"] > 0 else 0.0
         rec = {
             "driverId": e["driverId"],
             "name": e["name"],
-            "starts": e["starts"],
-            "wins": e["wins"],
-            "top5": e["top5"],
-            "top10": e["top10"],
-            "poles": e["poles"],
-            "lapsLed": e["lapsLed"],
+            "starts": e["starts"] + adj.get("starts", 0),
+            "wins": e["wins"] + adj.get("wins", 0),
+            "top5": e["top5"] + adj.get("top5", 0),
+            "top10": e["top10"] + adj.get("top10", 0),
+            "poles": e["poles"] + adj.get("poles", 0),
+            "lapsLed": e["lapsLed"] + adj.get("lapsLed", 0),
             "avgFinish": avg_fin,
         }
         by_id[did] = rec
