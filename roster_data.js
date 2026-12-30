@@ -276,7 +276,7 @@ const rosterData = {
     "status": "part-time"
   },
   "PENDING": {
-    "driver": "DAVID WESTOVER JR",
+    "driver": "OPEN",
     "status": "part-time"
   }
 };
