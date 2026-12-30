@@ -261,7 +261,7 @@ const rosterData = {
   },
   "04": {
     "driver": "BRET GUZIK",
-    "status": ""
+    "status": "full-time"
   },
   "08": {
     "driver": "JACKSON DUKE",
