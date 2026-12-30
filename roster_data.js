@@ -5,7 +5,7 @@ const rosterData = {
   },
   "2": {
     "driver": "NICK NICKERSON",
-    "status": ""
+    "status": "full-time"
   },
   "3": {
     "driver": "MARK GALLOWAY",
@@ -25,15 +25,15 @@ const rosterData = {
   },
   "7": {
     "driver": "BENJAMIN LACY",
-    "status": ""
+    "status": "full-time"
   },
   "8": {
     "driver": "KEVIN FOSTER",
-    "status": ""
+    "status": "full-time"
   },
   "9": {
     "driver": "DYLAN MCDONALD",
-    "status": ""
+    "status": "full-time"
   },
   "10": {
     "driver": "CORDELL MCFARLIN",
@@ -45,7 +45,7 @@ const rosterData = {
   },
   "12": {
     "driver": "BILL HARKINS",
-    "status": ""
+    "status": "full-time"
   },
   "13": {
     "driver": "",
@@ -65,11 +65,11 @@ const rosterData = {
   },
   "17": {
     "driver": "DI0NTE RADER",
-    "status": ""
+    "status": "part-time"
   },
   "18": {
     "driver": "VICTOR WEAVER",
-    "status": ""
+    "status": "full-time"
   },
   "19": {
     "driver": "",
@@ -105,7 +105,7 @@ const rosterData = {
   },
   "28": {
     "driver": "JOEY CRUZ",
-    "status": ""
+    "status": "full-time"
   },
   "29": {
     "driver": "GARRET BOBO",
@@ -113,11 +113,11 @@ const rosterData = {
   },
   "30": {
     "driver": "CARTER PHILLIPS",
-    "status": ""
+    "status": "full-time"
   },
   "31": {
     "driver": "CONNOR GIBSON",
-    "status": ""
+    "status": "full-time"
   },
   "32": {
     "driver": "TERRY KONDUS",
@@ -133,7 +133,7 @@ const rosterData = {
   },
   "37": {
     "driver": "CHAD HARTLE",
-    "status": ""
+    "status": "full-time"
   },
   "38": {
     "driver": "PETER MURPHY",
@@ -145,7 +145,7 @@ const rosterData = {
   },
   "43": {
     "driver": "JONATHON PLATT",
-    "status": ""
+    "status": "full-time"
   },
   "47": {
     "driver": "MICHAEL RAKES",
@@ -169,7 +169,7 @@ const rosterData = {
   },
   "54": {
     "driver": "MATT BAILEY",
-    "status": ""
+    "status": "part-time"
   },
   "62": {
     "driver": "TY CORINO",
@@ -177,7 +177,7 @@ const rosterData = {
   },
   "63": {
     "driver": "TRE ELLIS",
-    "status": ""
+    "status": "full-time"
   },
   "64": {
     "driver": "ADAM CLARK",
@@ -201,7 +201,7 @@ const rosterData = {
   },
   "76": {
     "driver": "MARK ALAN BIVENS",
-    "status": ""
+    "status": "part-time"
   },
   "77": {
     "driver": "TYSON KOPF",
@@ -229,7 +229,7 @@ const rosterData = {
   },
   "88": {
     "driver": "JOSH ADAMS",
-    "status": ""
+    "status": "full-time"
   },
   "91": {
     "driver": "BRANDON JACKSON",
@@ -237,7 +237,7 @@ const rosterData = {
   },
   "93": {
     "driver": "SCOTT SANDERSON",
-    "status": ""
+    "status": "full-time"
   },
   "96": {
     "driver": "LUCAS WILSON",
@@ -253,7 +253,7 @@ const rosterData = {
   },
   "00": {
     "driver": "Jackson Knaak",
-    "status": ""
+    "status": "full-time"
   },
   "02": {
     "driver": "NOLAN GROSS",
@@ -277,6 +277,10 @@ const rosterData = {
   },
   "PENDING": {
     "driver": "OPEN",
+    "status": "part-time"
+  },
+  "67": {
+    "driver": "AIDAN DOLL",
     "status": "part-time"
   }
 };
