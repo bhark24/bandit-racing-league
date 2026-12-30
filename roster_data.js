@@ -5,7 +5,7 @@ const rosterData = {
   },
   "2": {
     "driver": "NICK NICKERSON",
-    "status": "full-time"
+    "status": ""
   },
   "3": {
     "driver": "MARK GALLOWAY",
@@ -13,7 +13,7 @@ const rosterData = {
   },
   "4": {
     "driver": "LOGAN MURRAY",
-    "status": "full-time"
+    "status": ""
   },
   "5": {
     "driver": "SEAN BRITT",
@@ -21,19 +21,19 @@ const rosterData = {
   },
   "6": {
     "driver": "NICOLE KRIESEL",
-    "status": "full-time"
+    "status": ""
   },
   "7": {
     "driver": "BENJAMIN LACY",
-    "status": "full-time"
+    "status": ""
   },
   "8": {
     "driver": "KEVIN FOSTER",
-    "status": "full-time"
+    "status": ""
   },
   "9": {
     "driver": "DYLAN MCDONALD",
-    "status": "full-time"
+    "status": ""
   },
   "10": {
     "driver": "CORDELL MCFARLIN",
@@ -57,7 +57,7 @@ const rosterData = {
   },
   "15": {
     "driver": "MATT CROCKETT",
-    "status": "full-time"
+    "status": ""
   },
   "16": {
     "driver": "JOSHUA SUTHERLAND",
@@ -65,11 +65,11 @@ const rosterData = {
   },
   "17": {
     "driver": "DI0NTE RADER",
-    "status": "part-time"
+    "status": ""
   },
   "18": {
     "driver": "VICTOR WEAVER",
-    "status": "full-time"
+    "status": ""
   },
   "19": {
     "driver": "",
@@ -81,7 +81,7 @@ const rosterData = {
   },
   "21": {
     "driver": "NATHAN SANTOS",
-    "status": "part-time"
+    "status": ""
   },
   "22": {
     "driver": "",
@@ -93,7 +93,7 @@ const rosterData = {
   },
   "24": {
     "driver": "ETHAN SIKORSKI",
-    "status": "full-time"
+    "status": ""
   },
   "25": {
     "driver": "REAGAN FRUGE",
@@ -105,7 +105,7 @@ const rosterData = {
   },
   "28": {
     "driver": "JOEY CRUZ",
-    "status": "full-time"
+    "status": ""
   },
   "29": {
     "driver": "GARRET BOBO",
@@ -113,11 +113,11 @@ const rosterData = {
   },
   "30": {
     "driver": "CARTER PHILLIPS",
-    "status": "full-time"
+    "status": ""
   },
   "31": {
     "driver": "CONNOR GIBSON",
-    "status": "full-time"
+    "status": ""
   },
   "32": {
     "driver": "TERRY KONDUS",
@@ -133,7 +133,7 @@ const rosterData = {
   },
   "37": {
     "driver": "CHAD HARTLE",
-    "status": "full-time"
+    "status": ""
   },
   "38": {
     "driver": "PETER MURPHY",
@@ -145,19 +145,19 @@ const rosterData = {
   },
   "43": {
     "driver": "JONATHON PLATT",
-    "status": "full-time"
+    "status": ""
   },
   "47": {
     "driver": "MICHAEL RAKES",
-    "status": "full-time"
+    "status": ""
   },
   "50": {
     "driver": "DAVIS CARROLL",
-    "status": "full-time"
+    "status": ""
   },
   "51": {
     "driver": "CURTIS YANCEY",
-    "status": "part-time"
+    "status": ""
   },
   "52": {
     "driver": "JACKSON MUMMERT",
@@ -169,15 +169,15 @@ const rosterData = {
   },
   "54": {
     "driver": "MATT BAILEY",
-    "status": "part-time"
+    "status": ""
   },
   "62": {
     "driver": "TY CORINO",
-    "status": "full-time"
+    "status": ""
   },
   "63": {
     "driver": "TRE ELLIS",
-    "status": "full-time"
+    "status": ""
   },
   "64": {
     "driver": "ADAM CLARK",
@@ -201,7 +201,7 @@ const rosterData = {
   },
   "76": {
     "driver": "MARK ALAN BIVENS",
-    "status": "part-time"
+    "status": ""
   },
   "77": {
     "driver": "TYSON KOPF",
@@ -229,7 +229,7 @@ const rosterData = {
   },
   "88": {
     "driver": "JOSH ADAMS",
-    "status": "full-time"
+    "status": ""
   },
   "91": {
     "driver": "BRANDON JACKSON",
@@ -237,7 +237,7 @@ const rosterData = {
   },
   "93": {
     "driver": "SCOTT SANDERSON",
-    "status": "full-time"
+    "status": ""
   },
   "96": {
     "driver": "LUCAS WILSON",
@@ -245,7 +245,7 @@ const rosterData = {
   },
   "97": {
     "driver": "EDDIE HAGIGH",
-    "status": "full-time"
+    "status": ""
   },
   "99": {
     "driver": "JOSH BILLITER",
@@ -253,7 +253,7 @@ const rosterData = {
   },
   "00": {
     "driver": "Jackson Knaak",
-    "status": "full-time"
+    "status": ""
   },
   "02": {
     "driver": "NOLAN GROSS",
@@ -261,7 +261,7 @@ const rosterData = {
   },
   "04": {
     "driver": "BRET GUZIK",
-    "status": "full-time"
+    "status": ""
   },
   "08": {
     "driver": "JACKSON DUKE",
