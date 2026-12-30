@@ -13,7 +13,7 @@ const rosterData = {
   },
   "4": {
     "driver": "LOGAN MURRAY",
-    "status": ""
+    "status": "full-time"
   },
   "5": {
     "driver": "SEAN BRITT",
@@ -21,7 +21,7 @@ const rosterData = {
   },
   "6": {
     "driver": "NICOLE KRIESEL",
-    "status": ""
+    "status": "full-time"
   },
   "7": {
     "driver": "BENJAMIN LACY",
@@ -57,7 +57,7 @@ const rosterData = {
   },
   "15": {
     "driver": "MATT CROCKETT",
-    "status": ""
+    "status": "full-time"
   },
   "16": {
     "driver": "JOSHUA SUTHERLAND",
@@ -81,7 +81,7 @@ const rosterData = {
   },
   "21": {
     "driver": "NATHAN SANTOS",
-    "status": ""
+    "status": "part-time"
   },
   "22": {
     "driver": "",
@@ -93,7 +93,7 @@ const rosterData = {
   },
   "24": {
     "driver": "ETHAN SIKORSKI",
-    "status": ""
+    "status": "full-time"
   },
   "25": {
     "driver": "REAGAN FRUGE",
@@ -149,15 +149,15 @@ const rosterData = {
   },
   "47": {
     "driver": "MICHAEL RAKES",
-    "status": ""
+    "status": "full-time"
   },
   "50": {
     "driver": "DAVIS CARROLL",
-    "status": ""
+    "status": "full-time"
   },
   "51": {
     "driver": "CURTIS YANCEY",
-    "status": ""
+    "status": "part-time"
   },
   "52": {
     "driver": "JACKSON MUMMERT",
@@ -173,7 +173,7 @@ const rosterData = {
   },
   "62": {
     "driver": "TY CORINO",
-    "status": ""
+    "status": "full-time"
   },
   "63": {
     "driver": "TRE ELLIS",
@@ -245,7 +245,7 @@ const rosterData = {
   },
   "97": {
     "driver": "EDDIE HAGIGH",
-    "status": ""
+    "status": "full-time"
   },
   "99": {
     "driver": "JOSH BILLITER",
