@@ -35,7 +35,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Teko:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1798595596">
+    <link rel="stylesheet" href="styles.css?v=1798595839">
     <style>
         .card {
             padding: 0;
@@ -213,11 +213,11 @@
             background: rgba(255, 204, 0, 0.08);
         }
     </style>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=1798595596">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=1798595596">
-    <link rel="shortcut icon" href="favicon.ico?v=1798595596">
-    <link rel="manifest" href="manifest.json?v=1798595596">
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1798595596">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=1798595839">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=1798595839">
+    <link rel="shortcut icon" href="favicon.ico?v=1798595839">
+    <link rel="manifest" href="manifest.json?v=1798595839">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1798595839">
 </head>
 <body>
     <!-- Navbar -->
@@ -563,10 +563,10 @@
         </div>
     </section>
 
-    <script src="supabase_config.js?v=1798595596"></script>
-    <script src="teams_data.js?v=1798595596"></script>
-    <script src="roster_data.js?v=1798595596"></script>
-    <script src="season16_stats_data.js?v=1798595596"></script>
+    <script src="supabase_config.js?v=1798595839"></script>
+    <script src="teams_data.js?v=1798595839"></script>
+    <script src="roster_data.js?v=1798595839"></script>
+    <script src="season16_stats_data.js?v=1798595839"></script>
     <script>
         const grid = document.getElementById('driver-grid');
 
@@ -709,8 +709,6 @@
             "CURTISYANCEY": "Curtis Yancey.png",
             "CORDELLMCFARLIN": "Cordell McFarlin.png",
             "DAVIDLEAKEY": "David Leakey.png",
-            "DAVIDWESTOVERJR": "David Westover.pmg.png",
-            "DAVIDWESTOVER": "David Westover.pmg.png",
             "DAVISCARROLL": "Davis Carroll.png",
             "DIANTERODER": "Dionte_number.png",
             "DIONTERADER": "Dionte_number.png",
@@ -718,7 +716,6 @@
             "ETHANSIKORSKI": "Ethan Sikorski.png",
             "JACKSONDUKE": "Jackson_Duke.png",
             "JASONALLEGRINI": "Jason Allegrini.png",
-            "JOSHADAMS": "Josh Adams.png",
             "JOSHBILLITER": "Josh Billiter.png",
             "JOSHBILITER": "Josh Billiter.png",
             "LOGANMURRAY": "Logan Murray.png",
@@ -955,7 +952,7 @@
                         ${hasDriver ? `
                             <img src="${getTruckImgPath(data.driver)}" class="truck-banner-img" onerror="this.remove(); document.getElementById('num-badge-${num}').classList.add('centered');">
                             <div id="num-badge-${num}" class="floating-number-badge">
-                                ${num === 'PENDING' ? '<span class="car-number" style="font-size: 1.55rem; letter-spacing: 1px;">PENDING</span>' : `<img src="${getDriverImgPath(data.driver)}" class="custom-number-img ${num === '84' ? 'invert-white' : ''}" onerror="this.onerror=null; this.outerHTML='${numLabel}'">`}
+                                ${num === 'PENDING' ? '' : `<img src="${getDriverImgPath(data.driver)}" class="custom-number-img ${num === '84' ? 'invert-white' : ''}" onerror="this.onerror=null; this.outerHTML='${numLabel}'">`}
                             </div>
                         ` : `
                             <div id="num-badge-${num}" class="floating-number-badge centered">
@@ -1221,6 +1218,6 @@
             <p>&copy; 2026 Bandit Racing League. All rights reserved.</p>
         </div>
     </footer>
-    <script src="brl_app.js?v=1798595596"></script>
+    <script src="brl_app.js?v=1798595839"></script>
 </body>
 </html>

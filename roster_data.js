@@ -84,8 +84,8 @@ const rosterData = {
     "status": "part-time"
   },
   "22": {
-    "driver": "JOSH ADAMS",
-    "status": "full-time"
+    "driver": "",
+    "status": "available"
   },
   "23": {
     "driver": "DYLAN NICASTRO",
@@ -228,8 +228,8 @@ const rosterData = {
     "status": "part-time"
   },
   "88": {
-    "driver": "DAVID WESTOVER JR",
-    "status": "part-time"
+    "driver": "JOSH ADAMS",
+    "status": "full-time"
   },
   "91": {
     "driver": "BRANDON JACKSON",
@@ -276,7 +276,7 @@ const rosterData = {
     "status": "part-time"
   },
   "PENDING": {
-    "driver": "OPEN",
+    "driver": "DAVID WESTOVER JR",
     "status": "part-time"
   }
 };
