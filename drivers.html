@@ -35,7 +35,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Teko:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1798601561">
+    <link rel="stylesheet" href="styles.css?v=1798601798">
     <style>
         .card {
             padding: 0;
@@ -284,11 +284,11 @@
             background: rgba(255, 204, 0, 0.08);
         }
     </style>
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=1798601561">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=1798601561">
-    <link rel="shortcut icon" href="favicon.ico?v=1798601561">
-    <link rel="manifest" href="manifest.json?v=1798601561">
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1798601561">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png?v=1798601798">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png?v=1798601798">
+    <link rel="shortcut icon" href="favicon.ico?v=1798601798">
+    <link rel="manifest" href="manifest.json?v=1798601798">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1798601798">
 </head>
 <body>
     <!-- Navbar -->
@@ -458,10 +458,11 @@
         </div>
     </div>
 
-    <script src="supabase_config.js?v=1798601561"></script>
-    <script src="teams_data.js?v=1798601561"></script>
-    <script src="roster_data.js?v=1798601561"></script>
-    <script src="season16_stats_data.js?v=1798601561"></script>
+    <script src="supabase_config.js?v=1798601798"></script>
+    <script src="teams_data.js?v=1798601798"></script>
+    <script src="roster_data.js?v=1798601798"></script>
+    <script src="season16_stats_data.js?v=1798601798"></script>
+    <script src="career_stats_data.js?v=1798601798"></script>
     <script>
         const grid = document.getElementById('driver-grid');
 
@@ -759,6 +760,25 @@
             return season16StatsData.drivers.find(d => d.driverId === srhId) || null;
         }
 
+        function findCareerDriverStats(srhId, driverName) {
+            if (typeof careerStatsData === 'undefined') return null;
+            if (srhId && careerStatsData.byId && careerStatsData.byId[String(srhId)]) {
+                return careerStatsData.byId[String(srhId)];
+            }
+            if (!driverName || !careerStatsData.byName) return null;
+            const norm = normalizeName(driverName);
+            const aliases = {
+                'RICKYHART': 'RICKYHARTJR',
+                'JONATHONPLATT': 'JOHNATHONPLATT',
+                'BENJAMINLACY': 'BENJAMINILACY',
+                'JOSHADAMS': 'JOSHUALADAMS',
+                'JOSHBILLITER': 'JOSHUABILLITER',
+                'DI0NTERADER': 'DIANTERODER',
+                'DIONTERADER': 'DIANTERODER'
+            };
+            return careerStatsData.byName[norm] || careerStatsData.byName[aliases[norm]] || null;
+        }
+
         let lastRosterJson = '';
 
         function renderSeason17RegisteredBox() {
@@ -905,21 +925,22 @@
                     const norm = normalizeName(data.driver);
                     const srhId = SRH_IDS[norm];
                     s16Stats = findSeason16DriverStats(srhId);
-                    if (s16Stats) {
-                        const avgFin = s16Stats.avgFinish != null ? Number(s16Stats.avgFinish).toFixed(1) : '—';
+                    const cardStats = findCareerDriverStats(srhId, data.driver) || s16Stats;
+                    if (cardStats) {
+                        const avgFin = cardStats.avgFinish != null ? Number(cardStats.avgFinish).toFixed(1) : '—';
                         quickStatsHtml = `
-                            <div class="driver-quick-stats">
+                            <div class="driver-quick-stats" title="All-Time BRL League Career Totals">
                                 <div class="driver-quick-stat-cell">
-                                    <div class="driver-quick-stat-val" style="color: var(--chase-yellow);">${s16Stats.wins || 0}</div>
-                                    <div class="driver-quick-stat-lbl">${(s16Stats.wins || 0) === 1 ? 'WIN' : 'WINS'}</div>
+                                    <div class="driver-quick-stat-val" style="color: var(--chase-yellow);">${cardStats.wins || 0}</div>
+                                    <div class="driver-quick-stat-lbl">${(cardStats.wins || 0) === 1 ? 'WIN' : 'WINS'}</div>
                                 </div>
                                 <div class="driver-quick-stat-cell">
-                                    <div class="driver-quick-stat-val">${s16Stats.top5 || 0}</div>
+                                    <div class="driver-quick-stat-val">${cardStats.top5 || 0}</div>
                                     <div class="driver-quick-stat-lbl">TOP 5</div>
                                 </div>
                                 <div class="driver-quick-stat-cell">
-                                    <div class="driver-quick-stat-val" style="color: #00d4ff;">${s16Stats.poles || 0}</div>
-                                    <div class="driver-quick-stat-lbl">${(s16Stats.poles || 0) === 1 ? 'POLE' : 'POLES'}</div>
+                                    <div class="driver-quick-stat-val" style="color: #00d4ff;">${cardStats.poles || 0}</div>
+                                    <div class="driver-quick-stat-lbl">${(cardStats.poles || 0) === 1 ? 'POLE' : 'POLES'}</div>
                                 </div>
                                 <div class="driver-quick-stat-cell">
                                     <div class="driver-quick-stat-val" style="color: #34d399;">${avgFin}</div>
@@ -1065,20 +1086,25 @@
                 <img src="${getTruckImgPath(drv)}" alt="${drv}" style="max-height: 145px; max-width: 100%; object-fit: contain; filter: drop-shadow(0 10px 16px rgba(0,0,0,0.9));" onerror="this.outerHTML='<span class=\\'car-number\\' style=\\'font-size:2.4rem;\\'>${data.noNumber ? 'PAST CHAMPION' : '#' + num}</span>'">
             `;
 
+            const career = findCareerDriverStats(srhId, drv);
             const statsEl = document.getElementById('spotlight-stats');
-            if (s16) {
-                const avgFin = s16.avgFinish != null ? Number(s16.avgFinish).toFixed(1) : '—';
+            if (career || s16) {
+                const c = career || s16;
+                const avgFin = c.avgFinish != null ? Number(c.avgFinish).toFixed(1) : '—';
+                const headingLabel = career
+                    ? `All-Time BRL League Career (${(careerStatsData && careerStatsData.racesCounted) || 247} Audited Races)`
+                    : 'Season 16 Snapshot';
                 statsEl.innerHTML = `
-                    <div style="font-size: 0.72rem; color: #9aa3b2; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;">Season 16 Career Snapshot</div>
+                    <div style="font-size: 0.72rem; color: #9aa3b2; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px;">${headingLabel}</div>
                     <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center;">
-                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${s16.starts || 0}</div><div class="driver-quick-stat-lbl">STARTS</div></div>
-                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val" style="color:var(--chase-yellow);">${s16.wins || 0}</div><div class="driver-quick-stat-lbl">WINS</div></div>
-                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${s16.top5 || 0}</div><div class="driver-quick-stat-lbl">TOP 5</div></div>
-                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${s16.top10 || 0}</div><div class="driver-quick-stat-lbl">TOP 10</div></div>
-                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val" style="color:#00d4ff;">${s16.poles || 0}</div><div class="driver-quick-stat-lbl">POLES</div></div>
-                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${(s16.lapsLed || 0).toLocaleString()}</div><div class="driver-quick-stat-lbl">LAPS LED</div></div>
+                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${c.starts || 0}</div><div class="driver-quick-stat-lbl">STARTS</div></div>
+                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val" style="color:var(--chase-yellow);">${c.wins || 0}</div><div class="driver-quick-stat-lbl">WINS</div></div>
+                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${c.top5 || 0}</div><div class="driver-quick-stat-lbl">TOP 5</div></div>
+                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${c.top10 || 0}</div><div class="driver-quick-stat-lbl">TOP 10</div></div>
+                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val" style="color:#00d4ff;">${c.poles || 0}</div><div class="driver-quick-stat-lbl">POLES</div></div>
+                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${(c.lapsLed || 0).toLocaleString()}</div><div class="driver-quick-stat-lbl">LAPS LED</div></div>
                         <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val" style="color:#34d399;">${avgFin}</div><div class="driver-quick-stat-lbl">AVG FIN</div></div>
-                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${(s16.points || 0).toLocaleString()}</div><div class="driver-quick-stat-lbl">POINTS</div></div>
+                        <div class="driver-quick-stat-cell"><div class="driver-quick-stat-val">${s16 ? (s16.points || 0).toLocaleString() : '—'}</div><div class="driver-quick-stat-lbl">S16 PTS</div></div>
                     </div>
                 `;
             } else {
@@ -1313,6 +1339,6 @@
             <p>&copy; 2026 Bandit Racing League. All rights reserved.</p>
         </div>
     </footer>
-    <script src="brl_app.js?v=1798601561"></script>
+    <script src="brl_app.js?v=1798601798"></script>
 </body>
 </html>
