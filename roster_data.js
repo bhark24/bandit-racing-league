@@ -189,7 +189,7 @@ const rosterData = {
   },
   "72": {
     "driver": "MASON PHLEGAR",
-    "status": ""
+    "status": "part-time"
   },
   "73": {
     "driver": "BRANDON GEERS",
@@ -257,7 +257,7 @@ const rosterData = {
   },
   "02": {
     "driver": "NOLAN GROSS",
-    "status": ""
+    "status": "part-time"
   },
   "04": {
     "driver": "BRET GUZIK",
