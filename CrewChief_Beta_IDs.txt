@@ -1,6 +1,6 @@
-!UPDATE_VERSION=1.1.34
+!UPDATE_VERSION=1.1.36
 !UPDATE_LINK=https://banditracingleague.net/assets/Bandit_Crew_Chief_Beta.exe
-!UPDATE_MESSAGE=New Bandit Crew Chief Beta update available! Click to download.
+!UPDATE_MESSAGE=New Bandit Crew Chief Beta v1.1.36 available (Le Mans Ultimate support, ACC sectors/traffic, spotter & wheel fixes)! Click to download.
 # Bandit Crew Chief Beta — Authorized iRacing Customer IDs (optional ID:CODE for AMS2/RaceRoom-only activation)
 315521:BRL-BILL
 496221 # Nicole
